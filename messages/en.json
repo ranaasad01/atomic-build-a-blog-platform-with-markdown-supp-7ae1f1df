@@ -1,0 +1,640 @@
+{
+  "nav": {
+    "home": "Home",
+    "write": "Write",
+    "tags": "Tags"
+  },
+  "footer": {
+    "nav_heading": "Navigation",
+    "topics_heading": "Topics",
+    "topics": [
+      "Technology & Dev",
+      "Design & Creative",
+      "Writing & Productivity",
+      "Open Source",
+      "Career & Growth"
+    ],
+    "copyright": "© {year} Inkwell. All rights reserved.",
+    "made_by": "Written by {author}"
+  },
+  "hero": [
+    "Search across every post by title, tag, or keyword",
+    "Filter by topic to find exactly what you're looking for",
+    "New posts published every week — subscribe to stay current"
+  ],
+  "featured-post": [
+    {
+      "label": "Title",
+      "value": "The Markdown Renaissance: Why Plain Text Is Winning Again"
+    },
+    {
+      "label": "Excerpt",
+      "value": "From Notion to Obsidian to GitHub READMEs, plain text is staging a quiet comeback. We explore why developers and writers alike are returning to the simplicity of markdown — and what that means for the future of publishing."
+    },
+    {
+      "label": "Author",
+      "value": "Jordan Mercer"
+    },
+    {
+      "label": "Date",
+      "value": "June 12, 2025"
+    },
+    {
+      "label": "Read time",
+      "value": "8 min read"
+    },
+    {
+      "label": "Tags",
+      "value": "Technology, Writing, Open Source"
+    }
+  ],
+  "filters-search": [
+    {
+      "label": "All Posts",
+      "description": "Browse the complete archive without filters"
+    },
+    {
+      "label": "Technology & Dev",
+      "description": "Tutorials, tooling, and engineering essays"
+    },
+    {
+      "label": "Design & Creative",
+      "description": "Process, craft, and visual thinking"
+    },
+    {
+      "label": "Writing & Productivity",
+      "description": "Systems for thinking and creating better"
+    },
+    {
+      "label": "Open Source",
+      "description": "Projects, contributions, and community stories"
+    },
+    {
+      "label": "Career & Growth",
+      "description": "Lessons from shipping real products"
+    }
+  ],
+  "post-list": [
+    {
+      "title": "How I Built a Static Blog With Next.js 14 and MDX",
+      "excerpt": "A step-by-step walkthrough of setting up a content pipeline using the App Router, next-mdx-remote, and Tailwind Typography.",
+      "author": "Jordan Mercer",
+      "date": "May 28, 2025",
+      "readTime": "11 min read",
+      "tags": "Next.js, MDX, Tutorial"
+    },
+    {
+      "title": "Syntax Highlighting Without the Bloat: Shiki vs. Prism.js",
+      "excerpt": "A practical comparison of the two most popular code highlighting libraries, with bundle size benchmarks and real rendering examples.",
+      "author": "Anika Osei",
+      "date": "June 3, 2025",
+      "readTime": "7 min read",
+      "tags": "Performance, Tooling, Code"
+    },
+    {
+      "title": "Writing for the Web: Why Your Line Length Matters More Than Your Font",
+      "excerpt": "Typography research shows that line length has a bigger impact on reading comfort than typeface choice. Here's what the data says.",
+      "author": "Jordan Mercer",
+      "date": "June 7, 2025",
+      "readTime": "6 min read",
+      "tags": "Typography, Design, UX"
+    },
+    {
+      "title": "Table of Contents Done Right: Auto-Generating TOC From Markdown Headings",
+      "excerpt": "A deep dive into remark plugins and scroll-spy logic for building a sticky, accessible table of contents from any MDX document.",
+      "author": "Priya Sundaram",
+      "date": "June 10, 2025",
+      "readTime": "9 min read",
+      "tags": "Accessibility, MDX, React"
+    },
+    {
+      "title": "Dark Mode for Reading: Contrast Ratios, Eye Strain, and the Science Behind It",
+      "excerpt": "Not all dark modes are created equal. We look at WCAG guidelines, real-world contrast ratios, and what makes a dark theme comfortable.",
+      "author": "Anika Osei",
+      "date": "June 14, 2025",
+      "readTime": "5 min read",
+      "tags": "Design, Accessibility, Dark Mode"
+    },
+    {
+      "title": "From Draft to Published: A Markdown-First Writing Workflow",
+      "excerpt": "How to go from raw ideas in a plain text file to a polished, SEO-optimized post using only open-source tools and a terminal.",
+      "author": "Jordan Mercer",
+      "date": "June 18, 2025",
+      "readTime": "10 min read",
+      "tags": "Writing, Workflow, Open Source"
+    }
+  ],
+  "pagination": [
+    {
+      "label": "Page 1 of 4",
+      "description": "currently viewing posts 1–6"
+    },
+    {
+      "label": "Previous",
+      "description": "disabled on first page"
+    },
+    {
+      "label": "Page 1",
+      "description": "current, active state"
+    },
+    {
+      "label": "Page 2",
+      "description": "navigate to posts 7–12"
+    },
+    {
+      "label": "Page 3",
+      "description": "navigate to posts 13–18"
+    },
+    {
+      "label": "Page 4",
+      "description": "navigate to posts 19–24"
+    },
+    {
+      "label": "Next",
+      "description": "advance to the next set of posts"
+    }
+  ],
+  "post-header": [
+    {
+      "label": "Tag",
+      "value": "JavaScript"
+    },
+    {
+      "label": "Tag",
+      "value": "Web Performance"
+    },
+    {
+      "label": "Tag",
+      "value": "Node.js"
+    },
+    {
+      "label": "Read time",
+      "value": "9 min read"
+    },
+    {
+      "label": "Published",
+      "value": "June 12, 2025"
+    },
+    {
+      "label": "Author",
+      "value": "Marcus Hale"
+    },
+    {
+      "label": "Featured image alt",
+      "value": "A visual diagram of the JavaScript call stack, event queue, and microtask queue flowing in a loop"
+    }
+  ],
+  "table-of-contents": [
+    {
+      "heading": "What Is the Event Loop?",
+      "description": "A plain-language definition of the mechanism that keeps JavaScript non-blocking"
+    },
+    {
+      "heading": "The Call Stack Explained",
+      "description": "How synchronous code is pushed, executed, and popped frame by frame"
+    },
+    {
+      "heading": "Web APIs & the Task Queue",
+      "description": "Where setTimeout, fetch, and DOM events live while they wait"
+    },
+    {
+      "heading": "Microtasks vs. Macrotasks",
+      "description": "Why Promises resolve before setTimeout even at 0ms delay"
+    },
+    {
+      "heading": "Visualizing the Loop Step by Step",
+      "description": "An annotated walkthrough of a real async code snippet"
+    },
+    {
+      "heading": "Common Pitfalls & How to Avoid Them",
+      "description": "Blocking the main thread, stacked timers, and infinite microtask loops"
+    },
+    {
+      "heading": "Practical Takeaways",
+      "description": "Five rules you can apply in your code today"
+    }
+  ],
+  "author-info": [
+    {
+      "label": "Name",
+      "value": "Marcus Hale — Senior Software Engineer & Technical Writer"
+    },
+    {
+      "label": "Twitter",
+      "value": "@marcushale_dev"
+    },
+    {
+      "label": "GitHub",
+      "value": "github.com/marcushale"
+    },
+    {
+      "label": "Website",
+      "value": "marcushale.dev"
+    },
+    {
+      "label": "Specialties",
+      "value": "JavaScript, Node.js, Web Performance, Developer Tooling"
+    }
+  ],
+  "related-posts": [
+    {
+      "title": "Async/Await Under the Hood",
+      "description": "What your await keyword is actually doing to the call stack, and why unhandled rejections are silent killers",
+      "readTime": "7 min read",
+      "tag": "JavaScript"
+    },
+    {
+      "title": "Web Workers in Practice",
+      "description": "Offloading CPU-heavy tasks to a background thread without the boilerplate headache",
+      "readTime": "6 min read",
+      "tag": "Web Performance"
+    },
+    {
+      "title": "Node.js Streams Demystified",
+      "description": "How readable, writable, and transform streams keep memory flat even on gigabyte payloads",
+      "readTime": "11 min read",
+      "tag": "Node.js"
+    },
+    {
+      "title": "The Cost of Hydration",
+      "description": "Why your React app feels slow after the first paint, and how to measure and fix it",
+      "readTime": "8 min read",
+      "tag": "Web Performance"
+    }
+  ],
+  "editor-header": [
+    {
+      "label": "Post title input",
+      "description": "type your headline here, e.g. 'How I Built a Markdown Blog in a Weekend'"
+    },
+    {
+      "label": "Autosave indicator",
+      "description": "shows 'Saving…' while syncing and 'All changes saved' when up to date"
+    },
+    {
+      "label": "Publish button",
+      "description": "promotes your draft to live with a single click"
+    },
+    {
+      "label": "Draft status badge",
+      "description": "clearly labels the post as Draft, Published, or Scheduled"
+    }
+  ],
+  "markdown-editor": [
+    {
+      "shortcut": "**Bold**",
+      "description": "⌘B wraps selected text in double asterisks"
+    },
+    {
+      "shortcut": "*Italic*",
+      "description": "⌘I wraps selected text in single asterisks"
+    },
+    {
+      "shortcut": "# Heading",
+      "description": "prefix a line with # through ### for H1–H3"
+    },
+    {
+      "shortcut": "```language",
+      "description": "open a fenced code block; the language label powers syntax highlighting"
+    },
+    {
+      "shortcut": "> Blockquote",
+      "description": "prefix a line with > for pull-quote styling"
+    },
+    {
+      "shortcut": "- [ ] Task list",
+      "description": "checkbox items rendered as interactive to-dos in preview"
+    },
+    {
+      "shortcut": "| Table | Syntax |",
+      "description": "pipe-delimited tables auto-render with styled headers"
+    },
+    {
+      "shortcut": "![alt](url)",
+      "description": "inline image with responsive sizing in the rendered output"
+    },
+    {
+      "shortcut": "[Link text](url)",
+      "description": "hyperlinks open in a new tab in the live preview"
+    },
+    {
+      "shortcut": "Toolbar shortcuts",
+      "description": "Bold, Italic, Link, Image, Code, Quote, Heading, List buttons above the textarea"
+    }
+  ],
+  "live-preview": [
+    {
+      "feature": "Realtime rendering",
+      "description": "preview re-renders on every keystroke with zero perceptible lag"
+    },
+    {
+      "feature": "Syntax highlighting",
+      "description": "code blocks are highlighted via Shiki using the same theme as the published post"
+    },
+    {
+      "feature": "Copy-code button",
+      "description": "each code block in the preview shows a one-click copy icon in the top-right corner"
+    },
+    {
+      "feature": "Responsive typography",
+      "description": "body text renders at 1.125rem with 1.75 line-height, matching the Post Detail page exactly"
+    },
+    {
+      "feature": "Dark / light toggle",
+      "description": "switch preview theme independently to verify contrast in both modes"
+    },
+    {
+      "feature": "Table of contents preview",
+      "description": "a collapsible TOC panel shows the heading hierarchy auto-extracted from your content"
+    },
+    {
+      "feature": "Estimated read time",
+      "description": "updates live as you write, displayed in the preview header alongside the post title"
+    }
+  ],
+  "metadata-form": [
+    {
+      "field": "Slug",
+      "description": "auto-generated from your title (e.g. 'how-i-built-a-markdown-blog'); edit to customize the URL"
+    },
+    {
+      "field": "Excerpt",
+      "description": "a 1–2 sentence summary shown on post cards and in the meta description; max 160 characters"
+    },
+    {
+      "field": "Tags",
+      "description": "add comma-separated tags (e.g. 'Next.js, TypeScript, MDX') to power tag archive pages and related-post suggestions"
+    },
+    {
+      "field": "Featured image URL",
+      "description": "paste a direct image URL or upload a file; used as the post hero and og:image"
+    },
+    {
+      "field": "SEO title",
+      "description": "defaults to your post title; override to craft a search-optimized headline up to 60 characters"
+    },
+    {
+      "field": "SEO description",
+      "description": "defaults to your excerpt; override for a custom meta description up to 160 characters"
+    },
+    {
+      "field": "Canonical URL",
+      "description": "optional; set if this post is republished from another source to avoid duplicate-content penalties"
+    },
+    {
+      "field": "Scheduled publish date",
+      "description": "pick a future date and time to auto-publish; leave blank to publish immediately"
+    }
+  ],
+  "publish-controls": [
+    {
+      "action": "Save Draft",
+      "description": "persists all changes without making the post publicly visible; safe to use at any time"
+    },
+    {
+      "action": "Publish Now",
+      "description": "makes the post live immediately at its slug URL with full SEO meta tags active"
+    },
+    {
+      "action": "Schedule",
+      "description": "sets a future publish date and time; the post goes live automatically at the chosen moment"
+    },
+    {
+      "action": "Preview in New Tab",
+      "description": "opens the fully rendered post in a separate tab exactly as readers will see it"
+    },
+    {
+      "action": "Delete Post",
+      "description": "permanently removes the draft or published post after a confirmation prompt"
+    }
+  ],
+  "home": {
+    "hero_heading": "Ideas worth reading, written in plain text.",
+    "hero_body": "A minimal blog platform for writers who think in markdown. Discover long-form essays, technical deep-dives, and creative writing — all rendered beautifully, right in your browser.",
+    "hero_cta": "Start reading",
+    "featured_heading": "Editor's Pick",
+    "featured_body": "Our most-read piece this week — a deep look at how modern tooling is reshaping the way developers write and ship documentation.",
+    "featured_cta": "Read the full post",
+    "filters_heading": "Find what you're looking for",
+    "filters_body": "Browse by topic or search the full archive. Every post is tagged and indexed so you can go straight to what matters to you.",
+    "filters_cta": "Search posts",
+    "posts_heading": "Latest Posts",
+    "posts_body": "Fresh writing, updated regularly. Each post includes an estimated read time, tags, and a short excerpt so you can decide what's worth your attention.",
+    "pagination_heading": "More posts",
+    "pagination_body": "You're viewing page 1 of 4. Use the controls below to keep exploring the archive.",
+    "pagination_cta": "Next page"
+  },
+  "post": {
+    "heading": "Understanding the JavaScript Event Loop: A Deep Dive",
+    "byline": "Published on June 12, 2025 · by Marcus Hale · in JavaScript, Web Performance",
+    "toc_heading": "In This Article",
+    "author_heading": "About the Author",
+    "author_bio": "Marcus Hale is a senior software engineer and technical writer focused on JavaScript runtimes, web performance, and developer tooling. He has spent the last eight years building production systems at scale and translating low-level concepts into clear, practical writing.",
+    "related_heading": "Keep Reading",
+    "related_body": "More posts on JavaScript, async patterns, and web performance.",
+    "cta_heading": "Never miss a deep dive.",
+    "cta_body": "New posts on JavaScript, performance, and the craft of engineering land in your inbox every other week. No noise — just the good stuff.",
+    "cta_button": "Subscribe for free"
+  },
+  "write": {
+    "heading": "New Post",
+    "body": "Give your post a title to get started. Your draft is saved automatically as you write.",
+    "cta": "Publish Post",
+    "editor_heading": "Write in Markdown",
+    "editor_body": "The editor supports full CommonMark syntax plus GitHub-flavored extensions — tables, task lists, fenced code blocks with language hints, and footnotes.",
+    "preview_heading": "Live Preview",
+    "preview_body": "See your post exactly as readers will — rendered markdown, syntax-highlighted code, responsive typography, and all.",
+    "metadata_heading": "Post Settings",
+    "metadata_body": "Complete your post's metadata before publishing. These fields control how your post appears in search results, social shares, and the tag archive pages.",
+    "publish_heading": "Ready to Share?",
+    "publish_body": "Choose how and when your post goes live. You can always return to edit a published post — changes take effect immediately on save."
+  },
+  "tags": {
+    "heading": "Posts tagged",
+    "body": "Browse all posts in this category.",
+    "back": "Back to all posts",
+    "no_posts": "No posts found for this tag yet."
+  },
+  "editor": {
+    "chars": "characters",
+    "contentLabel": "Content",
+    "contentPlaceholder": "Write your post in markdown…",
+    "editMode": "Edit",
+    "excerptLabel": "Excerpt",
+    "excerptPlaceholder": "Brief summary for previews",
+    "livePreview": "Live Preview",
+    "metaToggle": "Post Settings",
+    "moreTags": "Add more",
+    "previewEmpty": "Preview will appear here",
+    "previewMode": "Preview",
+    "previewPost": "Preview Post",
+    "publish": "Publish",
+    "publishPost": "Publish Post",
+    "published": "Published",
+    "removeTag": "Remove",
+    "saveDraft": "Save Draft",
+    "seoLabel": "Meta Description",
+    "seoPlaceholder": "Optimize for search engines",
+    "slugLabel": "URL Slug",
+    "slugPlaceholder": "post-url-slug",
+    "statusDraft": "Draft",
+    "statusError": "Error saving",
+    "statusIdle": "Ready",
+    "statusPublished": "Published",
+    "statusSaved": "Saved",
+    "statusSaving": "Saving…",
+    "tagsLabel": "Tags",
+    "tagsSelected": "tags added",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Enter post title",
+    "toolbarBold": "Bold",
+    "toolbarCode": "Code",
+    "toolbarHeading": "Heading",
+    "toolbarImage": "Image",
+    "toolbarItalic": "Italic",
+    "toolbarLink": "Link",
+    "updatePost": "Update Post",
+    "words": "Words"
+  },
+  "feed": {
+    "badge": "Featured",
+    "empty": {
+      "reset": "Start Writing",
+      "subtitle": "Your posts will appear here once published.",
+      "title": "No posts yet"
+    },
+    "featured": {
+      "label": "Featured"
+    },
+    "hero": {
+      "subtitle": "Thoughts, stories, and ideas.",
+      "title": "Blog"
+    },
+    "loadMore": "Load More",
+    "newsletter": {
+      "body": "Get new posts delivered to your inbox.",
+      "cta": "Subscribe",
+      "title": "Subscribe to our newsletter"
+    },
+    "results": {
+      "count": "{{count}} posts",
+      "none": "No posts found. Try adjusting your search."
+    },
+    "search": {
+      "ariaLabel": "Search blog posts",
+      "placeholder": "Search posts..."
+    },
+    "sidebar": {
+      "allTags": "All Tags",
+      "trending": "Trending Now"
+    }
+  },
+  "postDetail": {
+    "actions": "Actions",
+    "backToFeed": "Back to Feed",
+    "bookmarkPost": "Bookmark",
+    "colApp": "Appearance",
+    "colComfort": "Comfort",
+    "colRatio": "Ratio",
+    "colSwatch": "Color",
+    "comments": "Comments",
+    "contrastTableTitle": "Contrast Ratios",
+    "copyLink": "Copy Link",
+    "likePost": "Like",
+    "newsletterBody": "Get the latest posts delivered to your inbox.",
+    "newsletterCta": "Subscribe",
+    "newsletterDisclaimer": "We respect your privacy. Unsubscribe anytime.",
+    "newsletterEmailLabel": "Email Address",
+    "newsletterEyebrow": "Stay Updated",
+    "newsletterPlaceholder": "you@example.com",
+    "newsletterTitle": "Subscribe to Our Newsletter",
+    "relatedTitle": "Related Posts",
+    "save": "Save",
+    "saved": "Saved",
+    "share": "Share",
+    "shareTwitter": "Share on Twitter",
+    "tocLabel": "Table of Contents",
+    "tocTitle": "Jump to Section",
+    "viewAll": "View All",
+    "views": "{{count}} views",
+    "writtenBy": "Written by"
+  },
+  "tagArchive": {
+    "allTagsHeading": "All Tags",
+    "backToHome": "Back to Home",
+    "badge": "Tag",
+    "byTagHeading": "Posts tagged with {{tag}}",
+    "clearFilter": "Clear Filter",
+    "ctaBadge": "Start Writing",
+    "ctaBody": "Share your thoughts and ideas with our community.",
+    "ctaBrowse": "Browse All Posts",
+    "ctaHeading": "Ready to Publish?",
+    "ctaWrite": "Write a Post",
+    "emptyDescription": "No posts match this tag yet.",
+    "emptyTitle": "Nothing Here",
+    "exploreDescription": "Discover posts by topic and interest.",
+    "exploreTitle": "Explore Topics",
+    "filterLabel": "Filter by tag",
+    "goToPage": "Go to page {{page}}",
+    "headerDescription": "Explore articles organized by topic",
+    "heading": "Tags",
+    "nextPage": "Next",
+    "noResults": "No articles found with that tag",
+    "post": "article",
+    "postCount": "articles",
+    "posts": "Articles",
+    "prevPage": "Previous",
+    "searchLabel": "Search tags",
+    "searchPlaceholder": "Find a tag…",
+    "sortAlpha": "Alphabetical",
+    "sortCount": "Most articles",
+    "statPosts": "Total articles",
+    "statTags": "Total tags",
+    "subheading": "Browse by category",
+    "trendingHeading": "Trending now"
+  },
+  "tagsTech": {
+    "articlesCount": "articles",
+    "badge": "Featured",
+    "clearFilters": "Clear all",
+    "ctaBody": "Start exploring articles on this topic",
+    "ctaButton": "Browse articles",
+    "ctaHeading": "No articles yet",
+    "emptyBody": "Check back soon for new content",
+    "emptyHeading": "Nothing here yet",
+    "featuredLabel": "Featured",
+    "heading": "Articles",
+    "readArticle": "Read article",
+    "relatedTagsHeading": "Related topics",
+    "searchPlaceholder": "Search this tag…",
+    "subheading": "Curated stories and insights"
+  },
+  "writeEditor": {
+    "chars": "characters",
+    "cheatsheetTitle": "Markdown guide",
+    "contentPlaceholder": "Write your article here… Markdown supported",
+    "download": "Download",
+    "excerptPlaceholder": "Brief summary for previews",
+    "featuredDesc": "Highlight this article on your blog",
+    "featuredLabel": "Featured article",
+    "modePreview": "Preview",
+    "modeSplit": "Split view",
+    "modeWrite": "Write",
+    "noTagsYet": "Add tags to organize your content",
+    "pageSubtitle": "Create and publish with markdown",
+    "pageTitle": "Write",
+    "save": "Publish",
+    "saved": "Published",
+    "saving": "Publishing…",
+    "sidebarExcerpt": "Excerpt",
+    "sidebarStatus": "Status",
+    "sidebarTags": "Tags",
+    "statusDraft": "Draft",
+    "statusPublished": "Published",
+    "statusScheduled": "Scheduled",
+    "tagInputPlaceholder": "Add tags…",
+    "tipsTitle": "Markdown Tips",
+    "titlePlaceholder": "Give your post a title",
+    "words": "Words"
+  }
+}
